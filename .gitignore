@@ -1,0 +1,11 @@
+# Generated presentation verification artifacts
+presentation_workspace/**/scratch/
+
+# Office temporary lock files
+~$*.pptx
+presentation_workspace/**/output/~$*.pptx
+
+# Local dependency/cache folders
+node_modules/
+.DS_Store
+Thumbs.db
